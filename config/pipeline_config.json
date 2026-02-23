@@ -1,0 +1,29 @@
+{
+  "voice_profiles": [
+    {
+      "profile_id": "test_mock",
+      "reference_audio": "test_mock.wav",
+      "reference_text": "This is a test voice sample for mock mode.",
+      "created_at": 1776911580.9331138
+    },
+    {
+      "profile_id": "voice_1776911138",
+      "reference_audio": "test_mock.wav",
+      "reference_text": "Hello, my name is fromt and this is a voice sample for cloning. I am recording this to create a virtual voice that can speak on my behalf.",
+      "created_at": 1776911580.933123
+    },
+    {
+      "profile_id": "voice_1776911183",
+      "reference_audio": "my_voice_sample.wav",
+      "reference_text": "Hello, my name is fromt and this is a voice sample for cloning. I am recording this to create a virtual voice that can speak on my behalf.",
+      "created_at": 1776911580.933125
+    },
+    {
+      "profile_id": "voice_1776911580",
+      "reference_audio": "my_voice_sample.wav",
+      "reference_text": "Hello, my name is fromt and this is a voice sample for cloning. I am recording this to create a virtual voice that can speak on my behalf.",
+      "created_at": 1776911580.9378748
+    }
+  ],
+  "active_profile_id": "test_mock"
+}

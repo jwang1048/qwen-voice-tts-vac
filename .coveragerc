@@ -1,0 +1,66 @@
+[coverage:run]
+# Coverage configuration for VoiceClone project
+
+# Source directories to measure coverage for
+source =
+    src
+
+# Files and directories to exclude from coverage
+omit =
+    venv/*
+    */venv/*
+    */tests/*
+    */__pycache__/*
+    */site-packages/*
+    setup.py
+    */virtualenv.py
+
+# Branch coverage (measure which branches are taken)
+branch = True
+
+# Coverage configuration options
+parallel = True
+
+[coverage:report]
+# Report settings
+
+# Minimum percentage of coverage required
+fail_under = 80
+
+# Show line numbers
+show_missing = True
+
+# Sort report by missing lines
+sort = Cover
+
+# Regular expressions for lines to exclude from coverage
+exclude_lines =
+    # Exclude debug and development code
+    pragma: no cover
+    def __repr__
+    raise AssertionError
+    raise NotImplementedError
+    if __name__ == .__main__.:
+    if TYPE_CHECKING:
+    @abstractmethod
+
+    # Exclude test-related code
+    def test_
+
+    # Exclude common patterns
+    if 0:
+    if False:
+    if __debug__:
+
+[coverage:html]
+# HTML report settings
+directory = htmlcov
+
+[coverage:xml]
+# XML report settings (for CI/CD)
+output = coverage.xml
+
+[coverage:json]
+# JSON report settings
+output = coverage.json
+pretty_print = True

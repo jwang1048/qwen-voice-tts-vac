@@ -1,0 +1,1 @@
+Hello, this is a test voice sample for voice cloning. I am speaking clearly to ensure good results with the Qwen TTS model. This recording will be used to create my AI voice clone profile.
